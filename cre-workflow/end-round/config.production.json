@@ -1,0 +1,6 @@
+{
+  "schedule": "*/5 * * * *",
+  "evmChainName": "ethereum-testnet-sepolia",
+  "receiverAddress": "0x6154A856B7164c44147df2Dc2D850b169A67DFF9",
+  "gasLimit": "500000"
+}

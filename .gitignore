@@ -1,0 +1,184 @@
+# ==========================================
+# Environment Variables & API Keys
+# ==========================================
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+.env.*.local
+**/.env
+**/.env.local
+**/.env.development
+**/.env.test
+**/.env.production
+
+# Secrets and API keys
+*.key
+*.pem
+secrets/
+.secrets/
+**/secrets/
+
+# ==========================================
+# Foundry / Solidity
+# ==========================================
+smart-contracts/cache/
+smart-contracts/out/
+smart-contracts/broadcast/
+smart-contracts/deployments/
+smart-contracts/lib/
+smart-contracts/.gas-snapshot
+smart-contracts/.coverage/
+smart-contracts/coverage/
+smart-contracts/lcov.info
+
+# Foundry cache
+cache/
+out/
+broadcast/
+
+# ==========================================
+# Node.js / Frontend
+# ==========================================
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+*.local
+
+# Frontend specific
+frontend/build/
+frontend/dist/
+frontend/.vite/
+cre-workflows/**/node_modules/
+cre-workflows/**/dist/
+
+# ==========================================
+# IDEs and Editors
+# ==========================================
+# VSCode
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.history/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ==========================================
+# Operating System Files
+# ==========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.directory
+.Trash-*
+
+# ==========================================
+# Testing & Coverage
+# ==========================================
+coverage/
+*.coverage
+.nyc_output/
+.coverage/
+htmlcov/
+*.lcov
+
+# ==========================================
+# Logs
+# ==========================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==========================================
+# Temporary Files
+# ==========================================
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# ==========================================
+# Dependencies
+# ==========================================
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ==========================================
+# Blockchain Specific
+# ==========================================
+# Wallet files (NEVER commit these!)
+*.keystore
+*.json.backup
+wallet.json
+mnemonic.txt
+private-keys.txt
+
+# Deployment addresses (optional - decide if you want to track these)
+# addresses.json
+
+# Transaction receipts
+receipts/
+txs/
+
+# ==========================================
+# CRE Workflows
+# ==========================================
+cre-workflows/**/.env
+cre-workflows/**/secrets.json
+cre-workflows/**/config.local.json
+
+# ==========================================
+# Misc
+# ==========================================
+*.pid
+*.seed
+*.pid.lock
+.eslintcache
+.cache/
